@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init)",
+      "Bash(git add .)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: Frontend Developer Portfolio\n\nCreated a modern, responsive portfolio website with:\n- Hero section with social links\n- About section\n- Skills section with progress bars\n- Projects showcase\n- Contact form\n- Smooth scrolling and animations\n- Mobile-responsive navigation\n\nGenerated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
